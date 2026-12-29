@@ -86,7 +86,7 @@ figcaption::before{content:"Figure " attr(data-n) ". ";font-weight:700}
 .year>h3.n{font:400 clamp(34.2px,3.42vw,46.8px)/1 "LM Display",LM,serif}
 .year ul{border-top:2px solid var(--deep)}
 .talk{display:grid;grid-template-columns:124px minmax(0,1fr) 206px 132px;gap:0 24px;padding-block:9px;border-bottom:1px solid #0f4a5333}
-.talk .k{font-style:italic}.talk.inv .k{font-weight:700;font-style:normal;color:var(--deep)}.talk .w{font-variant-numeric:tabular-nums}.talk .acts{grid-column:1/-1}
+.talk .k{font-style:italic}.talk.inv .talk .w{font-variant-numeric:tabular-nums}.talk .acts{grid-column:1/-1}
 #attended{margin-top:36px}summary{cursor:pointer;padding-block:9px;width:fit-content;font-style:italic}#attended ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px 40px;margin-top:10px}#attended b{display:block;font-weight:400}#attended li{line-height:1.4}
 
 .teaching{background:var(--bg)}
