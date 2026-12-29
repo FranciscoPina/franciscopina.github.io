@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "title": "Nonparametric Estimation of the Diffusion-Interaction Function in Particle Systems",
+      "authors": "Amorino, C., Pina, F., Podolskij, M.",
+      "venue": "arXiv:2609.24374",
+      "volume": "",
+      "pages": "",
+      "date": "2026-09-21",
+      "type": "Preprint",
+      "url": "",
+      "pdf": "https://arxiv.org/abs/2609.24374",
+      "code": ""
+    },
+    {
+      "title": "Weighted Nuclear Elastic Net Estimation of (Near-) Low-Rank Drift Matrices in Ornstein–Uhlenbeck Processes",
+      "authors": "Marushkevych, D., Pina, F., Podolskij, M.",
+      "venue": "arXiv:2608.12838",
+      "volume": "",
+      "pages": "",
+      "date": "2026-08-13",
+      "type": "Preprint",
+      "url": "",
+      "pdf": "https://arxiv.org/abs/2608.12838",
+      "code": ""
+    },
+    {
+      "title": "Consistent support recovery for high-dimensional diffusions",
+      "authors": "Marushkevych, D., Pina, F., Podolskij, M.",
+      "venue": "Stochastic Processes and their Applications",
+      "volume": "201",
+      "pages": "105062",
+      "date": "2026",
+      "type": "Journal article",
+      "url": "https://doi.org/10.1016/j.spa.2026.105062",
+      "pdf": "https://arxiv.org/abs/2501.16703",
+      "code": ""
+    },
+    {
+      "title": "Sampling effects on Lasso estimation of drift functions in high-dimensional diffusion processes",
+      "authors": "Amorino, C., Pina, F., Podolskij, M.",
+      "venue": "Electronic Journal of Statistics",
+      "volume": "19(2)",
+      "pages": "5068–5116",
+      "date": "2025",
+      "type": "Journal article",
+      "url": "https://doi.org/10.1214/25-EJS2453",
+      "pdf": "https://arxiv.org/abs/2408.08638",
+      "code": ""
+    }
+  ]
+}

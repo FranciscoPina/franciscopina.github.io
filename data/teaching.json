@@ -1,0 +1,34 @@
+{
+  "courses": [
+    {
+      "name": "Linear Algebra I for Mathematics",
+      "when": "Winter 2025–2026 and winter 2026–2027"
+    },
+    {
+      "name": "Analysis II for Physics",
+      "when": "Summer 2024–2025"
+    },
+    {
+      "name": "MathForge, support sessions for Bachelor's students in Mathematics",
+      "when": "Summer 2024–2025"
+    },
+    {
+      "name": "Statistics and Probability for Engineers",
+      "when": "Winter 2023–2024"
+    }
+  ],
+  "theses": [
+    {
+      "name": "Introduction to Concentration Inequalities and Martingale Theory",
+      "when": "2025–2026"
+    },
+    {
+      "name": "Matrix Estimation and Completion",
+      "when": "2024–2025"
+    },
+    {
+      "name": "High-Dimensional Statistics: An Introduction to the Lasso Estimator",
+      "when": "2023–2024"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "items": [
+    {
+      "event": "IMS International Conference on Statistics and Data Science (ICSDS)",
+      "title": "",
+      "place": "Split, Croatia",
+      "date": "2026-12-15",
+      "end": "2026-12-18",
+      "type": "Contributed talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Richard Nickl's Seminar",
+      "title": "",
+      "place": "Cambridge, United Kingdom",
+      "date": "2026-11-17",
+      "end": "",
+      "type": "Invited talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Statistics Seminar, Universidad Autónoma de Madrid",
+      "title": "",
+      "place": "Madrid, Spain",
+      "date": "2026-10-27",
+      "end": "",
+      "type": "Seminar",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "49th Research Students' Conference in Probability and Statistics",
+      "title": "",
+      "place": "Cambridge, United Kingdom",
+      "date": "2026-08-31",
+      "end": "2026-09-04",
+      "type": "Contributed talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "54th Probability Summer School",
+      "title": "",
+      "place": "Saint-Flour, France",
+      "date": "2026-06-29",
+      "end": "2026-07-11",
+      "type": "Contributed talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Dynstoch 2026",
+      "title": "",
+      "place": "Gothenburg, Sweden",
+      "date": "2026-06-15",
+      "end": "2026-06-17",
+      "type": "",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "5th Italian Meeting on Probability and Mathematical Statistics",
+      "title": "",
+      "place": "Palermo, Italy",
+      "date": "2026-06-08",
+      "end": "2026-06-12",
+      "type": "Invited talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "SIPS Journeys in Paris and Evry",
+      "title": "",
+      "place": "Paris, France",
+      "date": "2026-04-07",
+      "end": "2026-04-08",
+      "type": "",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Dolomites Winter School: Mean-field Systems in Finance, Neurosciences and AI",
+      "title": "",
+      "place": "Dolomites, Italy",
+      "date": "2026-01-11",
+      "end": "2026-01-16",
+      "type": "Contributed talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "IMS International Conference on Statistics and Data Science (ICSDS)",
+      "title": "",
+      "place": "Seville, Spain",
+      "date": "2025-12-15",
+      "end": "2025-12-18",
+      "type": "Contributed talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "International New Researchers Conference of the Institute of Mathematical Statistics",
+      "title": "",
+      "place": "Seville, Spain",
+      "date": "2025-12-11",
+      "end": "2025-12-12",
+      "type": "Lightning talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Autumn School in Probability and Dynamics on Groups",
+      "title": "",
+      "place": "Münster, Germany",
+      "date": "2025-09-22",
+      "end": "2025-09-26",
+      "type": "Lightning talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "European Young Statistician Meeting",
+      "title": "",
+      "place": "Torino, Italy",
+      "date": "2025-07-21",
+      "end": "2025-07-25",
+      "type": "Invited talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "44th Conference on Stochastic Processes and their Applications",
+      "title": "",
+      "place": "Wrocław, Poland",
+      "date": "2025-07-14",
+      "end": "2025-07-18",
+      "type": "",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Dynstoch 2025",
+      "title": "",
+      "place": "Le Mans, France",
+      "date": "2025-06-04",
+      "end": "2025-06-06",
+      "type": "Contributed talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "German Probability and Statistics Days",
+      "title": "",
+      "place": "Dresden, Germany",
+      "date": "2025-03-11",
+      "end": "2025-03-14",
+      "type": "Contributed talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Statistical and Probabilistic Analysis of Random Networks and Processes",
+      "title": "",
+      "place": "Nice, France",
+      "date": "2024-09-09",
+      "end": "2024-09-13",
+      "type": "",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "12th Bachelier World Congress",
+      "title": "",
+      "place": "Rio de Janeiro, Brazil",
+      "date": "2024-07-08",
+      "end": "2024-07-12",
+      "type": "",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "International Conference on Statistics and Related Fields",
+      "title": "",
+      "place": "Bertinoro, Italy",
+      "date": "2024-06-03",
+      "end": "2024-06-07",
+      "type": "",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Dynstoch 2024",
+      "title": "",
+      "place": "Kiel, Germany",
+      "date": "2024-05-22",
+      "end": "2024-05-24",
+      "type": "Contributed talk",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Stochastic Analysis and Statistics",
+      "title": "",
+      "place": "Tokyo, Japan",
+      "date": "2024-02-06",
+      "end": "2024-02-08",
+      "type": "",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Fractional Brownian Motion and its Applications",
+      "title": "",
+      "place": "Luxembourg",
+      "date": "2024-04-23",
+      "end": "2024-04-24",
+      "type": "",
+      "url": "",
+      "slides": ""
+    },
+    {
+      "event": "Workshop on Random Matrix Theory and High Dimensional Statistics for Complex Systems",
+      "title": "",
+      "place": "Luxembourg",
+      "date": "2023-08-29",
+      "end": "2023-09-01",
+      "type": "",
+      "url": "",
+      "slides": ""
+    }
+  ]
+}

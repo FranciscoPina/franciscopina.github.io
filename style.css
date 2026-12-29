@@ -1,0 +1,117 @@
+/* Colores: el mar de la foto. Las figuras usan los mismos. */
+:root{--bg:#fff;--ink:#10282e;--accent:#0c7580;--pale:#e8f1f0;--panel:#fff;--cell:#f1f6f5;--rule:#10282e;--band:#cfe4e0;--deep:#0f4a53}
+/* Latin Modern, la letra de LaTeX */
+@font-face{font-family:LM;src:url(fonts/lm-regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:LM;src:url(fonts/lm-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:LM;src:url(fonts/lm-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"LM Display";src:url(fonts/lm-display.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"LM Caps";src:url(fonts/lm-caps.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"LM Math";src:url(fonts/lm-math.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 LM,"Latin Modern Roman","CMU Serif",Georgia,serif;overflow-x:clip;counter-reset:sec}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.wrap{position:relative;z-index:1;max-width:1140px;margin-inline:auto;padding-inline:max(5vw,18px)}
+section>.wrap,footer .wrap{padding-block:clamp(56px,7vw,100px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:18px;top:12px;background:var(--bg);padding:10px;z-index:3}
+/* Secciones numeradas, como en un artículo */
+h2{counter-increment:sec;counter-reset:sub;font-size:clamp(27px,2.88vw,37.8px);line-height:1.15;text-wrap:balance}
+h2::before{content:counter(sec);margin-right:.75em}
+h3{font-size:clamp(19.8px,1.8vw,23.4px);line-height:1.25;text-wrap:balance}
+input[type=range]{appearance:none;background:none;height:44px;width:100%;margin:0;cursor:pointer;color:inherit}
+input::-webkit-slider-runnable-track{height:1px;background:currentColor}
+input::-moz-range-track{height:1px;background:currentColor}
+input::-webkit-slider-thumb{appearance:none;width:18px;height:18px;margin-top:-8.5px;border-radius:50%;background:var(--accent);border:0;box-shadow:0 0 0 5px var(--panel)}
+input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--accent);border:0;box-shadow:0 0 0 5px var(--panel)}
+
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 24px;padding-block:16px}
+.brand,nav a{text-decoration:none;padding-block:9px;font-family:"LM Caps",LM,serif;font-size:18px}
+nav{display:flex;flex-wrap:wrap;gap:0 26px}nav a:hover,.brand:hover{color:var(--accent);text-decoration:underline}
+.hero{position:relative}
+#field{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) clamp(200px,19vw,250px);gap:clamp(32px,5vw,72px);align-items:start;padding-block:clamp(44px,7vw,100px) clamp(80px,9vw,130px)}
+h1{font:400 clamp(46.8px,6.93vw,100.8px)/1 "LM Display",LM,serif;letter-spacing:-.02em}
+.role{margin-top:24px;font-size:19.8px;font-style:italic;color:var(--accent)}
+.tagline{margin-top:14px;font-size:clamp(18.9px,1.62vw,21.6px);line-height:1.45;max-width:27em;text-wrap:pretty}
+.actions{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:22px}.actions a,.actions button{padding-block:9px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.actions button:hover{text-decoration-thickness:2px}.actions [aria-expanded=true]{color:var(--accent)}
+#me{margin-top:8px;max-width:34em;padding-left:18px;border-left:2px solid var(--accent);text-wrap:pretty}#me p+p{margin-top:8px}
+#photo{position:relative}
+#photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.82) brightness(1.05)}
+/* Bocadillo fijo: es el enlace que baja al correo */
+.bubble{position:absolute;left:calc(100% + 14px);top:7%;width:172px;padding:12px 14px 14px;background:var(--bg);color:var(--ink);border:1.5px solid var(--ink);border-radius:20px;font-size:18px;line-height:1.25;text-align:center;text-decoration:none;transform-origin:0 80%;animation:pop .45s .5s cubic-bezier(.2,1.5,.5,1) backwards;transition:transform .2s}
+@keyframes pop{from{opacity:0;transform:scale(.7)}}
+.bubble:hover{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;transform:scale(1.04)}
+.bubble::after{content:"";position:absolute;right:calc(100% - 3px);bottom:18px;width:26px;height:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 24'%3E%3Cg transform='matrix(-1 0 0 1 26 0)'%3E%3Cpath d='M0 0h3C8 9 15 15 25 19 16 21 8 20 0 16z' fill='%23fff'/%3E%3Cpath d='M3 0C8 9 15 15 25 19 16 21 9 20 3 16' fill='none' stroke='%2310282e' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+/* Deja sitio al bocadillo, que se apoya en el margen derecho */
+@media(min-width:1251px){.hero .wrap{--room:max(0px,196px - 5vw - max(0px,(100vw - 1140px)/2));grid-template-columns:minmax(0,1fr) calc(clamp(200px,19vw,250px) + var(--room))}#photo{margin-right:var(--room)}}
+#pause{position:absolute;z-index:1;left:calc(max(5vw,18px) + max(0px,(100vw - 1140px)/2));bottom:14px;font-size:15.3px;font-style:italic;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
+
+.research{background:var(--pale)}
+.lead{margin-top:20px;font-size:clamp(18px,1.53vw,20.7px);max-width:35em;text-wrap:pretty}
+#projects{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:0 clamp(20px,2.6vw,40px);margin-top:clamp(32px,3.6vw,52px)}
+.topic{counter-increment:sub;grid-row:1}
+.topic button{display:grid;grid-template-rows:1fr auto;width:100%;height:100%;padding:18px 0 12px;text-align:left;font-weight:700;border-top:2px solid var(--rule);border-bottom:3px solid transparent}
+.topic button:hover .tt{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.tt::before{content:counter(sec) "." counter(sub);margin-right:.6em}
+.more{margin-top:10px;font-weight:400;font-style:italic;font-size:17.1px;color:var(--accent)}.more::before{content:"Read more"}
+[aria-expanded=true] .more::before{content:"Close"}.topic [aria-expanded=true]{border-bottom-color:var(--accent)}
+.panel{grid-row:2;grid-column:1/-1;margin-top:34px}
+.panel[hidden]{display:none}
+.panel .x{max-width:40em;font-size:clamp(18px,1.44vw,19.8px);text-wrap:pretty}.panel .fig,.panel img{margin-top:28px;max-width:940px}.panel img{display:block;width:100%}
+.fig{background:var(--panel);border-block:2px solid var(--rule);padding:clamp(16px,2vw,26px)}
+.fig .eq{display:flex;flex-wrap:wrap;gap:6px 36px;font-size:clamp(17.1px,1.62vw,20.7px);overflow-x:auto;overflow-y:hidden;padding-bottom:14px}.fig math{flex:none;font-family:"LM Math","Latin Modern Math","STIX Two Math",math}
+.fig canvas{display:block;width:100%}
+.play{min-height:44px;font-style:italic;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.play:hover{text-decoration-thickness:2px}
+.tabs{display:flex;flex-wrap:wrap;gap:0 28px;margin-bottom:10px;border-bottom:1px solid var(--rule)}
+.tabs button{min-height:44px;font-style:italic;border-bottom:3px solid transparent;margin-bottom:-1px}.tabs button:hover{color:var(--accent)}
+.tabs [aria-pressed=true]{border-color:var(--accent);font-style:normal;font-weight:700}
+.sls{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 36px;margin-top:12px}
+.sl{display:grid;grid-template-columns:1fr auto;align-items:end;font-size:16.2px}.sl input{grid-column:1/-1;height:36px}
+figcaption{font-size:16.2px;line-height:1.42;margin-top:12px}
+figcaption::before{content:"Figure " attr(data-n) ". ";font-weight:700}
+
+#publist{margin-top:clamp(28px,3.5vw,48px)}
+.paper{counter-increment:bib -1;position:relative;padding:0 0 28px 64px;max-width:62em}
+.paper::before{content:"[" counter(bib) "]";position:absolute;left:0;top:0;font-size:clamp(18.9px,1.71vw,21.6px);line-height:1.3}
+.paper h3{font-size:clamp(18.9px,1.71vw,21.6px);line-height:1.3;text-wrap:pretty}.paper .m{margin-top:4px}
+.acts{display:flex;flex-wrap:wrap;gap:0 24px;align-items:baseline}.acts .kind{color:var(--accent);font-style:italic}
+.acts a,.acts button{padding-block:8px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.acts a:hover,.acts button:hover,#copy:hover{text-decoration-thickness:2px}
+
+.talks{background:var(--band)}.talks .year>h3.n{color:var(--deep)}
+.up{border-block:2px solid currentColor;padding:26px 0;margin-top:36px}
+.year{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 32px;margin-top:clamp(32px,3.6vw,52px)}
+.year>h3.n{font:400 clamp(34.2px,3.42vw,46.8px)/1 "LM Display",LM,serif}
+.year ul{border-top:2px solid var(--deep)}
+.talk{display:grid;grid-template-columns:124px minmax(0,1fr) 206px 132px;gap:0 24px;padding-block:9px;border-bottom:1px solid #0f4a5333}
+.talk .k{font-style:italic}.talk.inv .k{font-weight:700;font-style:normal;color:var(--deep)}.talk .w{font-variant-numeric:tabular-nums}.talk .acts{grid-column:1/-1}
+#attended{margin-top:36px}summary{cursor:pointer;padding-block:9px;width:fit-content;font-style:italic}#attended ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px 40px;margin-top:10px}#attended b{display:block;font-weight:400}#attended li{line-height:1.4}
+
+.teaching{background:var(--bg)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(28px,5vw,72px);margin-top:28px}
+.two ul{margin-top:12px;border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);padding-block:8px}.two li,.news li{padding-block:8px;line-height:1.4}.two b,.news b{display:block;font-weight:400}.two li{font-style:normal}
+#newslist{margin-top:24px}
+footer{background:var(--ink);color:#fff}footer .wrap{padding-block:clamp(36px,4vw,56px)}
+footer h2{font-size:clamp(21.6px,1.98vw,27px);margin-bottom:12px}
+#mail{font-weight:700;overflow-wrap:anywhere}
+#copy{min-height:44px;margin-inline:0 10px;padding-left:4px;font-style:italic;text-decoration:underline;text-underline-offset:.2em}
+#links{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:2px}#links a{padding-block:9px}
+.qed{position:absolute;right:max(5vw,18px);bottom:clamp(36px,4vw,56px);font-size:19.8px;line-height:1}
+/* Sin sitio al lado, el bocadillo sale debajo de la foto */
+@media(min-width:821px) and (max-width:1250px){.hero .wrap{align-items:start}.bubble{position:relative;display:block;left:0;top:0;margin-top:14px;width:100%}.bubble::after{display:none}}
+@media(max-width:820px){
+ nav{gap:0 20px}
+ .hero .wrap,#projects,.two,.year{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap{gap:28px;padding-block:16px 76px}h1{font-size:clamp(45px,13.05vw,93.6px)}
+ #photo{width:170px;order:-1}.bubble{right:auto;left:calc(100% + 12px);top:4%;width:min(190px,calc(95vw - 200px));padding:10px 8px 12px;font-size:17.1px;transform-origin:0 80%}
+
+ .topic,.panel{grid-row:auto}.panel{margin:20px 0 28px}.topic button{padding:14px 0 10px}.more{margin-top:2px}
+ .paper{padding-left:44px}
+ .talk{grid-template-columns:minmax(0,1fr) auto;padding-block:10px}.talk .w{grid-column:1/-1;opacity:.85}.talk .e{grid-column:1/-1}
+}
+@media(max-width:480px){.fig .eq{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bubble{transition:none;animation:none}}
+
+@media (max-width:480px){.fig .eq math{font-size:.86em}}

@@ -1,0 +1,29 @@
+{
+  "intro": "My research lies at the intersection of probability and statistics, and I have a genuine interest in stochastic systems. My main topics include, but are (of course!) not limited to, the following.",
+  "items": [
+    {
+      "title": "High-dimensional statistics for SDEs",
+      "text": "I am interested in estimation for complex systems of large dimension: regularised estimators, low-rank structure, clustering, concentration inequalities and optimal rates.",
+      "visual": "lasso",
+      "image": "",
+      "url": "",
+      "caption": "Estimating a sparse drift matrix."
+    },
+    {
+      "title": "McKean–Vlasov equations, mean-field limits and interacting particle systems",
+      "text": "I love studying McKean–Vlasov SDEs and their applications to estimation in particle systems and mean-field regimes.",
+      "visual": "interaction",
+      "image": "",
+      "url": "",
+      "caption": "A system of interacting particles."
+    },
+    {
+      "title": "Stochastic differential equations beyond classical noise",
+      "text": "I am drawn to SDEs with noise beyond Brownian motion, from long-memory fractional noise to heavy-tailed, pure-jump α-stable noise.",
+      "visual": "noise",
+      "image": "",
+      "url": "",
+      "caption": "An Ornstein–Uhlenbeck process with fractional or Lévy noise."
+    }
+  ]
+}
