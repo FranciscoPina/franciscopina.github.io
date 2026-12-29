@@ -2,10 +2,10 @@
   "name": "Francisco Pina",
   "role": "PhD researcher in Mathematics, University of Luxembourg",
   "tagline": "I work where probability meets mathematical statistics, on stochastic and complex systems.",
-  "bio": "I was born and raised in Spain, where I studied both mathematics and physics because I could never pick just one. Then I traded the sunshine for stochastic processes and moved to Luxembourg, where I am now doing my PhD with Mark Podolskij.",
+  "bio": "I was born and raised in Spain, where I studied both mathematics and physics because I could never pick just one. Then I traded the sunshine for stochastic processes and moved to Luxembourg, where I am now doing my PhD under the supervision of Prof. Mark Podolskij.",
   "photo": "/uploads/francisco.jpg",
-  "cv": "",
   "email": "francisco.pina@uni.lu",
+  "contact": "Want to discuss? Reach me by e‑mail!",
   "links": [
     {
       "label": "Google Scholar",
@@ -19,6 +19,5 @@
       "label": "University of Luxembourg",
       "url": "https://www.uni.lu/fstm-en/people/francisco-pina-monzo/"
     }
-  ],
-  "contact": "Want to discuss? Reach me by e‑mail!"
+  ]
 }
