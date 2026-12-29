@@ -1,0 +1,142 @@
+# Configuración del panel (Pages CMS)
+media:
+  input: uploads
+  output: /uploads
+content:
+  - name: publications
+    label: Publicaciones
+    type: file
+    path: data/publications.json
+    format: json
+    fields:
+      - name: items
+        label: Publicaciones
+        description: El orden da igual, la web las ordena por fecha.
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{title}" }
+        fields:
+          - { name: title, label: Título, type: string, required: true }
+          - { name: authors, label: Autores, type: string, description: "Formato: Amorino, C., Pina, F., Podolskij, M." }
+          - { name: venue, label: Revista o número de arXiv, type: string }
+          - { name: volume, label: Volumen, type: string }
+          - { name: pages, label: Páginas, type: string }
+          - { name: date, label: Fecha, type: string, required: true, description: "2026 o 2026-09-21" }
+          - name: type
+            label: Tipo
+            type: select
+            options:
+              values: ["Journal article", "Conference paper", "Preprint", "Book chapter", "Thesis"]
+          - { name: url, label: Enlace a la revista (DOI), type: string }
+          - { name: pdf, label: arXiv o PDF, type: string }
+          - { name: code, label: Enlace a código o datos, type: string }
+  - name: talks
+    label: Charlas
+    type: file
+    path: data/talks.json
+    format: json
+    fields:
+      - name: items
+        label: Charlas
+        description: "Pon la fecha completa (2027-03-15) y la próxima se destaca sola."
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{event}" }
+        fields:
+          - { name: event, label: Congreso o seminario, type: string, required: true }
+          - { name: title, label: Título de tu charla, type: string }
+          - { name: place, label: Lugar, type: string }
+          - { name: date, label: Primer día, type: string, required: true, description: "2027-03-15, o solo 2027 si no lo sabes" }
+          - { name: end, label: Último día, type: string, description: "2027-03-18 (vacío si es un solo día)" }
+          - name: type
+            label: Tipo (vacío si solo asististe)
+            type: select
+            options:
+              values: ["Invited talk", "Contributed talk", "Lightning talk", "Poster", "Seminar", "Workshop", "Outreach"]
+          - { name: url, label: Página del evento, type: string }
+          - { name: slides, label: Diapositivas (enlace o /uploads/archivo.pdf), type: string }
+  - name: news
+    label: Noticias
+    type: file
+    path: data/news.json
+    format: json
+    fields:
+      - name: items
+        label: Noticias
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{text}" }
+        fields:
+          - { name: text, label: Texto, type: text, required: true }
+          - { name: date, label: Fecha, type: date, required: true }
+          - { name: url, label: Enlace, type: string }
+  - name: research
+    label: Líneas de investigación
+    type: file
+    path: data/research.json
+    format: json
+    fields:
+      - { name: intro, label: Texto de introducción, type: text }
+      - name: items
+        label: Proyectos
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{title}" }
+        fields:
+          - { name: title, label: Nombre del proyecto, type: string, required: true }
+          - { name: text, label: Explicación, type: text }
+          - { name: caption, label: Leyenda de la figura, type: string }
+          - name: visual
+            label: Simulación
+            type: select
+            options:
+              values:
+                - { value: lasso, label: Lasso en un Ornstein-Uhlenbeck }
+                - { value: interaction, label: Partículas en interacción (drift y difusión) }
+                - { value: noise, label: Ruido fraccionario y de Lévy }
+          - { name: image, label: Imagen (sustituye a la simulación), type: image }
+          - { name: url, label: Enlace, type: string }
+  - name: teaching
+    label: Docencia
+    type: file
+    path: data/teaching.json
+    format: json
+    fields:
+      - name: courses
+        label: Asignaturas
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{name}" }
+        fields:
+          - { name: name, label: Nombre, type: string }
+          - { name: when, label: Cuándo, type: string }
+      - name: theses
+        label: Trabajos dirigidos
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{name}" }
+        fields:
+          - { name: name, label: Nombre, type: string }
+          - { name: when, label: Cuándo, type: string }
+  - name: profile
+    label: Perfil y contacto
+    type: file
+    path: data/profile.json
+    format: json
+    fields:
+      - { name: name, label: Nombre, type: string, required: true }
+      - { name: role, label: Puesto y universidad, type: string }
+      - { name: tagline, label: Frase de presentación, type: text }
+      - { name: bio, label: Texto corto de About me, type: text }
+      - { name: photo, label: Foto, type: image }
+      - { name: cv, label: CV (enlace o /uploads/cv.pdf), type: string }
+      - { name: email, label: Correo, type: string }
+      - { name: contact, label: Invitación a escribirte, type: string }
+      - name: links
+        label: Enlaces
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{label}" }
+        fields:
+          - { name: label, label: Texto, type: string }
+          - { name: url, label: Dirección, type: string }
